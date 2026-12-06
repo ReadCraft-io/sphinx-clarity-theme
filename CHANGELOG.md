@@ -14,6 +14,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 % - removed:
 -->
 
+## [Unreleased]
+
+- fixed: table of contents highlights the section at the reading position and keeps desktop and mobile highlights in sync
+
 ## [2.1.0] - 2026-03-14
 
 - added: styles for sphinx-tabs extension
